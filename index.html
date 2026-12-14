@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>一路坦途 · 车控</title>
+<style>
+:root{
+  --bg:#07090b; --panel:#111418; --panel2:#161a1f; --line:rgba(255,255,255,.08);
+  --txt:#e8ecf1; --dim:#8b95a3; --dim2:#5f6874; --acc:#ff6a1a; --acc2:#ffb066;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{
+  background:
+    radial-gradient(900px 520px at 78% -6%, rgba(255,106,26,.20), transparent 62%),
+    radial-gradient(700px 460px at 6% 12%, rgba(60,120,255,.10), transparent 60%),
+    var(--bg);
+  color:var(--txt); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  min-height:100vh; display:flex; flex-direction:column; align-items:center;
+  padding:26px 18px 40px;
+}
+.wrap{width:100%;max-width:520px;display:flex;flex-direction:column;gap:16px}
+.hero{
+  position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,106,26,.10),rgba(0,0,0,0) 60%),var(--panel);
+  box-shadow:0 24px 60px rgba(0,0,0,.55);
+}
+.hero img{display:block;width:100%;height:210px;object-fit:cover;opacity:.92}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,9,11,0) 30%,rgba(7,9,11,.92) 92%)}
+.hero .head{position:absolute;left:18px;right:18px;bottom:16px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--acc),#ff8f4d);
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;color:#1a0d05;
+  box-shadow:0 6px 18px rgba(255,106,26,.42);
+}
+.brand span{font-size:20px;font-weight:750;letter-spacing:.5px}
+.tag{margin-top:6px;font-size:12.5px;color:var(--dim);line-height:1.5}
+.panel{background:var(--panel2);border:1px solid var(--line);border-radius:18px;padding:18px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lbl{font-size:12px;color:var(--dim2);letter-spacing:.4px}
+.val{font-size:15px;font-weight:650;color:var(--txt)}
+.val.small{font-size:13px;font-weight:500;color:var(--dim)}
+.btn{
+  margin-top:16px;width:100%;height:56px;border:0;border-radius:15px;cursor:pointer;
+  background:linear-gradient(135deg,#ff6a1a,#ff8f4d);
+  color:#1a0d05;font-size:17px;font-weight:800;letter-spacing:1px;
+  box-shadow:0 14px 34px rgba(255,106,26,.32);
+  transition:transform .12s ease,filter .2s ease;
+  display:flex;align-items:center;justify-content:center;gap:8px;
+}
+.btn:active{transform:scale(.975)}
+.btn[disabled]{filter:saturate(.3) brightness(.8);cursor:default;box-shadow:none}
+.btn .sub{font-size:11.5px;font-weight:600;opacity:.72;letter-spacing:.2px}
+.notes{margin-top:14px;font-size:12.5px;line-height:1.75;color:var(--dim)}
+.notes b{color:var(--acc2);font-weight:650}
+.list{display:flex;flex-direction:column;gap:9px}
+.item{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.55;color:var(--dim)}
+.item i{
+  flex:0 0 auto;width:5px;height:5px;border-radius:50%;margin-top:7px;
+  background:var(--acc);box-shadow:0 0 8px rgba(255,106,26,.8);
+}
+.item span{color:var(--txt);font-weight:600}
+.foot{text-align:center;font-size:11.5px;color:var(--dim2);line-height:1.8;margin-top:6px}
+.state{font-size:12px;color:var(--dim2);margin-top:8px;min-height:16px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <img src="./assets/hero.jpg" alt="">
+    <div class="veil"></div>
+    <div class="head">
+      <div class="brand"><div class="logo">途</div><span>一路坦途</span></div>
+      <div class="tag">捷途旅行者 · 车主自建车控 · 直连车端</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="row">
+      <div><div class="lbl">当前版本</div><div class="val" id="ver">读取中…</div></div>
+      <div style="text-align:right"><div class="lbl">安装包</div><div class="val small" id="size">—</div></div>
+    </div>
+
+    <button class="btn" id="dl" disabled>
+      <span id="dlText">立即下载</span>
+      <span class="sub" id="dlSub"></span>
+    </button>
+    <div class="state" id="state"></div>
+
+    <div class="notes" id="notes"></div>
+  </div>
+
+  <div class="panel">
+    <div class="list">
+      <div class="item"><i></i><span>装一次就够</span>，之后新版本在 App 内直接推送、点一下就升级。</div>
+      <div class="item"><i></i><span>车况实时</span>：续航、油量、四轮胎压、12V 小电瓶电压与电量。</div>
+      <div class="item"><i></i><span>桌面组件</span>：4×2 车况卡片，锁车、开空调不用打开 App。</div>
+    </div>
+  </div>
+
+  <div class="foot">
+    安卓 8.0 及以上 · 安装时系统会提示「未知来源」，选允许即可<br>
+    页面每次自动读取最新版本，链接长期有效
+  </div>
+</div>
+
+<script>
+// 清单双源：CDN 优先，raw 兜底
+var MANIFESTS = [
+  "https://cdn.jsdelivr.net/gh/1yilutantu123/YILUTANTU@main/update-auth.json",
+  "https://raw.githubusercontent.com/1yilutantu123/YILUTANTU/main/update-auth.json"
+];
+var PASS_FALLBACKS = [
+  "https://github.com/1yilutantu123/YILUTANTU/releases/latest"
+];
+
+function el(id){ return document.getElementById(id); }
+
+function setState(t){ el("state").textContent = t || ""; }
+
+async function getJson(url){
+  var r = await fetch(url + (url.indexOf("?") >= 0 ? "&" : "?") + "t=" + Date.now(), {cache:"no-store"});
+  if(!r.ok) throw new Error("http " + r.status);
+  return await r.json();
+}
+
+function human(n){
+  if(!n || n <= 0) return "—";
+  return (n / 1048576).toFixed(1) + " MB";
+}
+
+async function headSize(url){
+  try{
+    var r = await fetch(url, {method:"HEAD", cache:"no-store"});
+    var len = r.headers.get("content-length");
+    return len ? human(parseInt(len, 10)) : null;
+  }catch(e){ return null; }
+}
+
+(async function(){
+  var m = null, okUrl = "";
+  for(var i = 0; i < MANIFESTS.length; i++){
+    try{ m = await getJson(MANIFESTS[i]); okUrl = MANIFESTS[i]; break; }catch(e){}
+  }
+  if(!m){
+    el("ver").textContent = "v2.4.2";
+    el("notes").innerHTML = "清单暂时读不到，可以直接用下载按钮的固定地址。";
+    el("dl").disabled = false;
+    el("dl").onclick = function(){ location.href = PASS_FALLBACKS[0]; };
+    return;
+  }
+
+  var ver = "v" + (m.versionName || "");
+  el("ver").textContent = ver;
+  el("dlText").textContent = "下载 " + ver;
+
+  var notes = (m.notes || "").trim();
+  if(notes){
+    el("notes").innerHTML = "<b>更新内容</b><br>" + notes.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+  }
+
+  var apk = m.urlChild || m.url;
+  var fb = m.urlFallbackChild || m.urlFallback;
+
+  el("dl").disabled = false;
+  el("dl").onclick = function(){
+    setState("正在打开下载…");
+    location.href = apk || fb || PASS_FALLBACKS[0];
+  };
+
+  var size = await headSize(apk);
+  if(!size && fb) size = await headSize(fb);
+  el("size").textContent = size || "APK";
+})();
+</script>
+</body>
+</html>
