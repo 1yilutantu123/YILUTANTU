@@ -1,9 +1,9 @@
 {
-  "versionCode": 197,
-  "versionName": "2.3.10",
-  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.10/YILUTANTU-2.3.10-host.apk",
-  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.10/YILUTANTU-2.3.10-auth.apk",
-  "urlFallback": "https://aka.doubaocdn.com/s/Hj7iw4Fl8R",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/dvm1YgYmyp",
-  "notes": "2.3.10 更新内容：\n· 修「点安装不弹框」：先查安装权限，权限没开直接拉设置页\n· 安装结果回执接上，被系统拦下就自动改用系统安装器弹框\n· 尾门状态修正、授权撤回/恢复都在这一版"
+  "versionCode": 198,
+  "versionName": "2.3.11",
+  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.11/YILUTANTU-2.3.11-host.apk",
+  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.11/YILUTANTU-2.3.11-auth.apk",
+  "urlFallback": "https://aka.doubaocdn.com/s/fM5JSQylDa",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/0YUCPr5GRC",
+  "notes": "2.3.11 更新内容：\n· 修「下载失败：GitHub 直链被墙」：下载与清单都带浏览器 UA/Referer，国内 CDN 不再挡\n· 授权台账令牌去空白；云端写不进时会给出撤回码，复制发我即可代写\n· 登录密码自动去首尾空白"
 }
