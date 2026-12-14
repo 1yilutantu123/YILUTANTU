@@ -1,9 +1,9 @@
 {
-  "versionCode": 200,
-  "versionName": "2.3.13",
-  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.13/YILUTANTU-2.3.13-auth.apk",
-  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.13/YILUTANTU-2.3.13-auth.apk",
-  "urlFallback": "https://aka.doubaocdn.com/s/ySYRJnZi6u",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/ySYRJnZi6u",
-  "notes": "2.3.13 更新内容：\n· 主机版与授权版拆成两条独立更新通道，各自清单、各自安装包\n· 下载与清单带浏览器 UA/Referer，国内网络可下"
+  "versionCode": 201,
+  "versionName": "2.3.14",
+  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.14/YILUTANTU-2.3.14-auth.apk",
+  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.14/YILUTANTU-2.3.14-auth.apk",
+  "urlFallback": "https://aka.doubaocdn.com/s/wImxYeWZpm",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/wImxYeWZpm",
+  "notes": "2.3.14 更新内容：\n· 进软件默认水墨丹青主题\n· 一号多车：账号下多台车可切换，车况车控跟着切\n· 更新推送改成水墨样式，一进 App 就弹，可直接在 App 内下载安装"
 }
