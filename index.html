@@ -151,7 +151,7 @@ async function headSize(url){
     }catch(e){}
   }
   if(!m){
-    el("ver").textContent = "v2.4.7";
+    el("ver").textContent = "v2.5.1";
     el("notes").innerHTML = "清单暂时读不到，可以直接用下载按钮的固定地址。";
     el("dl").disabled = false;
     el("dl").onclick = function(){ location.href = PASS_FALLBACKS[0]; };
