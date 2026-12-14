@@ -1,9 +1,9 @@
 {
-  "versionCode": 224,
-  "versionName": "2.5.1",
-  "notes": "2.5.1：旋转组件取消旋转，中间改为静态车模（漆色/车牌仍跟 App 同步），四个键不变",
-  "url": "https://aka.doubaocdn.com/s/2hzU5PXPD9",
-  "urlChild": "https://aka.doubaocdn.com/s/2hzU5PXPD9",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.1/YILUTANTU-2.5.1-auth.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.1/YILUTANTU-2.5.1-auth.apk"
+  "versionCode": 225,
+  "versionName": "2.5.2",
+  "notes": "2.5.2：下载后核对包名，更新源指错包（授权/主机）时自动拒绝安装",
+  "url": "https://aka.doubaocdn.com/s/g9Y4iyVP6l",
+  "urlChild": "https://aka.doubaocdn.com/s/g9Y4iyVP6l",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.2/YILUTANTU-2.5.2-auth.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.2/YILUTANTU-2.5.2-auth.apk"
 }
