@@ -115,8 +115,8 @@ var MANIFESTS = [
   "https://cdn.jsdelivr.net/gh/1yilutantu123/YILUTANTU@main/update-auth.json",
   "https://raw.githubusercontent.com/1yilutantu123/YILUTANTU/main/update-auth.json"
 ];
-var FIXED_APK = "https://aka.doubaocdn.com/s/g9Y4iyVP6l";
-var FIXED_FALLBACK = "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.2/YILUTANTU-2.5.2-auth.apk";
+var FIXED_APK = "https://aka.doubaocdn.com/s/cTGVowqEzr";
+var FIXED_FALLBACK = "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.3/YILUTANTU-2.5.3-auth.apk";
 var PASS_FALLBACKS = [
   "https://github.com/1yilutantu123/YILUTANTU/releases/latest"
 ];
@@ -153,7 +153,7 @@ async function headSize(url){
     }catch(e){}
   }
   if(!m){
-    el("ver").textContent = "v2.5.2";
+    el("ver").textContent = "v2.5.3";
     el("notes").innerHTML = "清单暂时读不到，可以直接用下载按钮的固定地址。";
     el("dl").disabled = false;
     el("dl").onclick = function(){ location.href = PASS_FALLBACKS[0]; };
