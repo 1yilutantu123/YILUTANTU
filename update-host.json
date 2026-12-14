@@ -1,9 +1,9 @@
 {
-  "versionCode": 226,
-  "versionName": "2.5.3",
-  "notes": "2.5.3：主机版仅限本机签发（其他机器装上也签不出码）；授权密钥轮换，旧主机包签的码全部失效",
-  "url": "https://aka.doubaocdn.com/s/kY7QWNf5Z9",
-  "urlChild": "https://aka.doubaocdn.com/s/kY7QWNf5Z9",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.3/YILUTANTU-2.5.3-host.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.3/YILUTANTU-2.5.3-host.apk"
+  "versionCode": 227,
+  "versionName": "2.5.4",
+  "notes": "2.5.4：修水墨主题下更新弹窗被撑成整屏高，弹窗恢复成中间小卡",
+  "url": "https://aka.doubaocdn.com/s/cyz5Er7NT0",
+  "urlChild": "https://aka.doubaocdn.com/s/cyz5Er7NT0",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.4/YILUTANTU-2.5.4-host.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.4/YILUTANTU-2.5.4-host.apk"
 }
