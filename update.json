@@ -3,7 +3,7 @@
   "versionName": "2.3.08",
   "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.08/YILUTANTU-2.3.08-host.apk",
   "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.08/YILUTANTU-2.3.08-auth.apk",
-  "urlFallback": "https://aka.doubaocdn.com/s/iCfqy67rfb",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/wn32EXhjVM",
+  "urlFallback": "https://aka.doubaocdn.com/s/2wU5GefVT6",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/QzbEerJtaE",
   "notes": "2.3.08 更新内容：\n· 更新进度条改成一辆汽车往前跑\n· 进 App 自动推送新版本，直接弹出更新内容\n· 检查更新多源兜底、破缓存，不再谎报已是最新\n· 下载与安装全程在 App 内完成，不跳转"
 }
