@@ -1,9 +1,9 @@
 {
-  "versionCode": 205,
-  "versionName": "2.3.18",
-  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.18/YILUTANTU-2.3.18-host.apk",
-  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.18/YILUTANTU-2.3.18-host.apk",
-  "urlFallback": "https://aka.doubaocdn.com/s/djaecwOpmc",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/djaecwOpmc",
-  "notes": "2.3.18 更新内容：\n· queryBindList 按官方信封补 brandCode:JETOUR\n· 通道原文支持一键复制"
+  "versionCode": 206,
+  "versionName": "2.3.19",
+  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.19/YILUTANTU-2.3.19-host.apk",
+  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.19/YILUTANTU-2.3.19-host.apk",
+  "urlFallback": "https://aka.doubaocdn.com/s/OJSWWPIBPG",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/OJSWWPIBPG",
+  "notes": "2.3.19 更新内容：\n· 新增「探数字钥匙接口」，在 BFF 上定位 getDigitalKeyInfo 真实路径"
 }
