@@ -1,9 +1,9 @@
 {
-  "versionCode": 198,
-  "versionName": "2.3.11",
-  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.11/YILUTANTU-2.3.11-host.apk",
-  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.11/YILUTANTU-2.3.11-auth.apk",
-  "urlFallback": "https://aka.doubaocdn.com/s/fM5JSQylDa",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/0YUCPr5GRC",
-  "notes": "2.3.11 更新内容：\n· 修「下载失败：GitHub 直链被墙」：下载与清单都带浏览器 UA/Referer，国内 CDN 不再挡\n· 授权台账令牌去空白；云端写不进时会给出撤回码，复制发我即可代写\n· 登录密码自动去首尾空白"
+  "versionCode": 200,
+  "versionName": "2.3.13",
+  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.13/YILUTANTU-2.3.13-host.apk",
+  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.13/YILUTANTU-2.3.13-host.apk",
+  "urlFallback": "https://aka.doubaocdn.com/s/5Llba7oYvV",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/5Llba7oYvV",
+  "notes": "2.3.13 更新内容：\n· 主机版与授权版拆成两条独立更新通道，各自清单、各自安装包\n· 下载与清单带浏览器 UA/Referer，国内网络可下"
 }

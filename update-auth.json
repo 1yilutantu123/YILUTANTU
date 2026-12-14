@@ -1,0 +1,9 @@
+{
+  "versionCode": 200,
+  "versionName": "2.3.13",
+  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.13/YILUTANTU-2.3.13-auth.apk",
+  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.13/YILUTANTU-2.3.13-auth.apk",
+  "urlFallback": "https://aka.doubaocdn.com/s/ySYRJnZi6u",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/ySYRJnZi6u",
+  "notes": "2.3.13 更新内容：\n· 主机版与授权版拆成两条独立更新通道，各自清单、各自安装包\n· 下载与清单带浏览器 UA/Referer，国内网络可下"
+}
