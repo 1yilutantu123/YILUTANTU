@@ -1,9 +1,9 @@
 {
-  "versionCode": 220,
-  "versionName": "2.4.7",
-  "notes": "2.4.7：新增 4×2 旋转车模组件——中间车模自转，左解锁/启动、右上锁/寻车，按键直接下发不进 App",
-  "url": "https://aka.doubaocdn.com/s/zVygmV7qqL",
-  "urlChild": "https://aka.doubaocdn.com/s/zVygmV7qqL",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.7/YILUTANTU-2.4.7-host.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.7/YILUTANTU-2.4.7-host.apk"
+  "versionCode": 221,
+  "versionName": "2.4.8",
+  "notes": "2.4.8：混动车显示动力电池电量与纯电续航；顶部油/电同显；电量不再被 kWh 值顶掉",
+  "url": "https://aka.doubaocdn.com/s/N1oxVRGTZa",
+  "urlChild": "https://aka.doubaocdn.com/s/N1oxVRGTZa",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.8/YILUTANTU-2.4.8-host.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.8/YILUTANTU-2.4.8-host.apk"
 }
