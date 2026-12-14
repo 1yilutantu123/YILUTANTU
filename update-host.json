@@ -1,9 +1,9 @@
 {
-  "versionCode": 216,
-  "versionName": "2.4.3",
-  "notes": "2.4.3：适配华为/荣耀——新增「机型适配」，可一键申请电池优化放行并直达应用启动管理；已清掉蓝牙权限",
-  "url": "https://aka.doubaocdn.com/s/ZmNxpVT9vr",
-  "urlChild": "https://aka.doubaocdn.com/s/ZmNxpVT9vr",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.3/YILUTANTU-2.4.3-host.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.3/YILUTANTU-2.4.3-host.apk"
+  "versionCode": 217,
+  "versionName": "2.4.4",
+  "notes": "2.4.4：闪退自动落日志（版本/机型/GLES/崩溃阶段+堆栈），下次进 App 弹一次，可复制或一键发送",
+  "url": "https://aka.doubaocdn.com/s/P4adajNqea",
+  "urlChild": "https://aka.doubaocdn.com/s/P4adajNqea",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.4/YILUTANTU-2.4.4-host.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.4/YILUTANTU-2.4.4-host.apk"
 }
