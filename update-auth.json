@@ -1,9 +1,9 @@
 {
-  "versionCode": 206,
-  "versionName": "2.3.19",
-  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.19/YILUTANTU-2.3.19-auth.apk",
-  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.19/YILUTANTU-2.3.19-auth.apk",
-  "urlFallback": "https://aka.doubaocdn.com/s/9kOa28txNn",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/9kOa28txNn",
-  "notes": "2.3.19 更新内容：\n· 新增「探数字钥匙接口」，在 BFF 上定位 getDigitalKeyInfo 真实路径"
+  "versionCode": 207,
+  "versionName": "2.3.20",
+  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.20/YILUTANTU-2.3.20-auth.apk",
+  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.20/YILUTANTU-2.3.20-auth.apk",
+  "urlFallback": "https://aka.doubaocdn.com/s/GIw46CFmDZ",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/GIw46CFmDZ",
+  "notes": "2.3.20 更新内容：\n· 数字钥匙探测加一条对照路径 /asd/v1/rt/data，判断 BFF 是整体 403 还是路径问题"
 }
