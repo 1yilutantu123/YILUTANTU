@@ -1,9 +1,9 @@
 {
-  "versionCode": 215,
-  "versionName": "2.4.2",
-  "notes": "2.4.2：车况新增 12V 小电瓶（电压 + 电量，未上报时显示破折号）",
-  "url": "https://aka.doubaocdn.com/s/pYVbxdlqhu",
-  "urlChild": "https://aka.doubaocdn.com/s/pYVbxdlqhu",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.2/YILUTANTU-2.4.2-host.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.2/YILUTANTU-2.4.2-host.apk"
+  "versionCode": 216,
+  "versionName": "2.4.3",
+  "notes": "2.4.3：适配华为/荣耀——新增「机型适配」，可一键申请电池优化放行并直达应用启动管理；已清掉蓝牙权限",
+  "url": "https://aka.doubaocdn.com/s/ZmNxpVT9vr",
+  "urlChild": "https://aka.doubaocdn.com/s/ZmNxpVT9vr",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.3/YILUTANTU-2.4.3-host.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.3/YILUTANTU-2.4.3-host.apk"
 }
