@@ -1,9 +1,9 @@
 {
-  "versionCode": 213,
-  "versionName": "2.4.0",
-  "notes": "2.4.0：移除蓝牙模块；更新检查改走 CDN，慢源 5 秒自动切；最新版不再推送",
-  "url": "https://aka.doubaocdn.com/s/mFgtHyum8s",
-  "urlChild": "https://aka.doubaocdn.com/s/mFgtHyum8s",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.0/YILUTANTU-2.4.0-auth.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.0/YILUTANTU-2.4.0-auth.apk"
+  "versionCode": 214,
+  "versionName": "2.4.1",
+  "notes": "2.4.1：删除「借道官方钥匙」；台账云端回写改到后台线程（修 NetworkOnMainThreadException）",
+  "url": "https://aka.doubaocdn.com/s/0LUiLcCsBf",
+  "urlChild": "https://aka.doubaocdn.com/s/0LUiLcCsBf",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.1/YILUTANTU-2.4.1-auth.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.1/YILUTANTU-2.4.1-auth.apk"
 }
