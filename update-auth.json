@@ -1,9 +1,9 @@
 {
-  "versionCode": 214,
-  "versionName": "2.4.1",
-  "notes": "2.4.1：删除「借道官方钥匙」；台账云端回写改到后台线程（修 NetworkOnMainThreadException）",
-  "url": "https://aka.doubaocdn.com/s/0LUiLcCsBf",
-  "urlChild": "https://aka.doubaocdn.com/s/0LUiLcCsBf",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.1/YILUTANTU-2.4.1-auth.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.1/YILUTANTU-2.4.1-auth.apk"
+  "versionCode": 215,
+  "versionName": "2.4.2",
+  "notes": "2.4.2：车况新增 12V 小电瓶（电压 + 电量，未上报时显示破折号）",
+  "url": "https://aka.doubaocdn.com/s/gIHzgxQFqR",
+  "urlChild": "https://aka.doubaocdn.com/s/gIHzgxQFqR",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.2/YILUTANTU-2.4.2-auth.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.2/YILUTANTU-2.4.2-auth.apk"
 }
