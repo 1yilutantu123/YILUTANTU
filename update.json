@@ -1,7 +1,7 @@
 {
-  "versionCode": 192,
-  "versionName": "2.3.05",
-  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.05/YILUTANTU-2.3.05-host.apk",
-  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.05/YILUTANTU-2.3.05-auth.apk",
-  "note": "2.3.05：水墨丹青按键改为莲花磨盘；我的页移除更新源输入"
+  "versionCode": 193,
+  "versionName": "2.3.06",
+  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.06/YILUTANTU-2.3.06-host.apk",
+  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.06/YILUTANTU-2.3.06-auth.apk",
+  "note": "2.3.06：检查更新按钮居中并带浮光跃金；更新全程在 App 内完成（下载后直接弹系统安装框）"
 }
