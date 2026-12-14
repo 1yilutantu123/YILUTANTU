@@ -99,7 +99,7 @@ body{
     <div class="list">
       <div class="item"><i></i><span>装一次就够</span>，之后新版本在 App 内直接推送、点一下就升级。</div>
       <div class="item"><i></i><span>车况实时</span>：续航、油量、四轮胎压、12V 小电瓶电压与电量。</div>
-      <div class="item"><i></i><span>桌面组件</span>：4×2 车况卡片，锁车、开空调不用打开 App。</div>
+      <div class="item"><i></i><span>桌面组件</span>：4×2 旋转车模卡，左解锁/启动、右上锁/寻车，点了直接下发。</div>
     </div>
   </div>
 
@@ -145,10 +145,13 @@ async function headSize(url){
 (async function(){
   var m = null, okUrl = "";
   for(var i = 0; i < MANIFESTS.length; i++){
-    try{ m = await getJson(MANIFESTS[i]); okUrl = MANIFESTS[i]; break; }catch(e){}
+    try{
+      var t = await getJson(MANIFESTS[i]);
+      if(!m || (t.versionCode || 0) > (m.versionCode || 0)) { m = t; okUrl = MANIFESTS[i]; }
+    }catch(e){}
   }
   if(!m){
-    el("ver").textContent = "v2.4.5";
+    el("ver").textContent = "v2.4.7";
     el("notes").innerHTML = "清单暂时读不到，可以直接用下载按钮的固定地址。";
     el("dl").disabled = false;
     el("dl").onclick = function(){ location.href = PASS_FALLBACKS[0]; };
