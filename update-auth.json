@@ -1,9 +1,9 @@
 {
-  "versionCode": 222,
-  "versionName": "2.4.9",
-  "notes": "2.4.9：旋转车模组件改成 16 帧硬切（去掉交叉淡入），转速更均匀、不再抽搐",
-  "url": "https://aka.doubaocdn.com/s/ClBdVjAzbq",
-  "urlChild": "https://aka.doubaocdn.com/s/ClBdVjAzbq",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.9/YILUTANTU-2.4.9-auth.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.9/YILUTANTU-2.4.9-auth.apk"
+  "versionCode": 223,
+  "versionName": "2.5.0",
+  "notes": "2.5.0：旋转车模转速降慢（170ms/帧，约 2.7 秒一圈）；更新弹窗再缩小",
+  "url": "https://aka.doubaocdn.com/s/cWC2T0uYt1",
+  "urlChild": "https://aka.doubaocdn.com/s/cWC2T0uYt1",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.0/YILUTANTU-2.5.0-auth.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.0/YILUTANTU-2.5.0-auth.apk"
 }
