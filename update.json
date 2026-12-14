@@ -1,7 +1,7 @@
 {
-  "versionCode": 190,
-  "versionName": "2.3.03",
-  "url": "https://aka.doubaocdn.com/s/MdfcgAegUy",
-  "urlChild": "https://aka.doubaocdn.com/s/54S4XNOG6T",
-  "note": "2.3.03：首帧类型自动轮试 0x03/06/04/02/05/01/00/40（对齐 hajirui 会话协议），每次连接只试一种"
+  "versionCode": 191,
+  "versionName": "2.3.04",
+  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.04/YILUTANTU-2.3.04-host.apk",
+  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.04/YILUTANTU-2.3.04-auth.apk",
+  "note": "2.3.04：更新源指向本仓库；首帧类型自动轮试 + 纯心跳长连"
 }
