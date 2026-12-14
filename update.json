@@ -1,7 +1,9 @@
 {
-  "versionCode": 193,
-  "versionName": "2.3.06",
-  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.06/YILUTANTU-2.3.06-host.apk",
-  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.06/YILUTANTU-2.3.06-auth.apk",
-  "note": "2.3.06：检查更新按钮居中并带浮光跃金；更新全程在 App 内完成（下载后直接弹系统安装框）"
+  "versionCode": 194,
+  "versionName": "2.3.07",
+  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.07/YILUTANTU-2.3.07-host.apk",
+  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.07/YILUTANTU-2.3.07-auth.apk",
+  "urlFallback": "https://aka.doubaocdn.com/s/AmocsLe62R",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/lwahUUXt7v",
+  "note": "2.3.07：修检查不到（清单 jsDelivr 兜底 + 破缓存）；下载自带国内备用源"
 }
