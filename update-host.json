@@ -1,9 +1,9 @@
 {
-  "versionCode": 218,
-  "versionName": "2.4.5",
-  "notes": "2.4.5：闪退自动上报后台（不用你手动发），发不出去自动排队下次补发；弹框会显示「已自动发送」时间",
-  "url": "https://aka.doubaocdn.com/s/uU7tH4qjlV",
-  "urlChild": "https://aka.doubaocdn.com/s/uU7tH4qjlV",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.5/YILUTANTU-2.4.5-host.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.5/YILUTANTU-2.4.5-host.apk"
+  "versionCode": 219,
+  "versionName": "2.4.6",
+  "notes": "2.4.6：更新弹窗改紧凑小卡；同版本 6 小时内只弹一次；修掉「装完又弹一次安装」",
+  "url": "https://aka.doubaocdn.com/s/ejZCbBjj0V",
+  "urlChild": "https://aka.doubaocdn.com/s/ejZCbBjj0V",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.6/YILUTANTU-2.4.6-host.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.6/YILUTANTU-2.4.6-host.apk"
 }
