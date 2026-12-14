@@ -115,6 +115,8 @@ var MANIFESTS = [
   "https://cdn.jsdelivr.net/gh/1yilutantu123/YILUTANTU@main/update-host.json",
   "https://raw.githubusercontent.com/1yilutantu123/YILUTANTU/main/update-host.json"
 ];
+var FIXED_APK = "https://aka.doubaocdn.com/s/TbkALrDvOy";
+var FIXED_FALLBACK = "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.1/YILUTANTU-2.5.1-host.apk";
 var PASS_FALLBACKS = [
   "https://github.com/1yilutantu123/YILUTANTU/releases/latest"
 ];
@@ -167,8 +169,8 @@ async function headSize(url){
     el("notes").innerHTML = "<b>更新内容</b><br>" + notes.replace(/&/g,"&amp;").replace(/</g,"&lt;");
   }
 
-  var apk = m.urlChild || m.url;
-  var fb = m.urlFallbackChild || m.urlFallback;
+  var apk = FIXED_APK;
+  var fb = FIXED_FALLBACK;
 
   el("dl").disabled = false;
   el("dl").onclick = function(){
