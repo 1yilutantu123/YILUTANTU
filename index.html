@@ -90,6 +90,7 @@ body{
       <span class="sub" id="dlSub"></span>
     </button>
     <div class="state" id="state"></div>
+    <div class="state"><a id="alt" href="https://github.com/1yilutantu123/YILUTANTU/releases/latest" style="color:#8b95a3;text-decoration:underline">下载慢或打不开？点这里换备用线路</a></div>
 
     <div class="notes" id="notes"></div>
   </div>
@@ -147,7 +148,7 @@ async function headSize(url){
     try{ m = await getJson(MANIFESTS[i]); okUrl = MANIFESTS[i]; break; }catch(e){}
   }
   if(!m){
-    el("ver").textContent = "v2.4.2";
+    el("ver").textContent = "v2.4.5";
     el("notes").innerHTML = "清单暂时读不到，可以直接用下载按钮的固定地址。";
     el("dl").disabled = false;
     el("dl").onclick = function(){ location.href = PASS_FALLBACKS[0]; };
@@ -175,6 +176,7 @@ async function headSize(url){
   var size = await headSize(apk);
   if(!size && fb) size = await headSize(fb);
   el("size").textContent = size || "APK";
+  if(fb) el("alt").href = fb;
 })();
 </script>
 </body>
