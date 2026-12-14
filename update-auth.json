@@ -1,9 +1,9 @@
 {
-  "versionCode": 202,
-  "versionName": "2.3.15",
-  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.15/YILUTANTU-2.3.15-auth.apk",
-  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.15/YILUTANTU-2.3.15-auth.apk",
-  "urlFallback": "https://aka.doubaocdn.com/s/9jEuoAoqU0",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/9jEuoAoqU0",
-  "notes": "2.3.15 更新内容：\n· 已是最新不再弹推送\n· 推送框缩小，一屏轻量显示\n· 点「稍后」立即收起，下次进 App 再推\n· 推送框的下载与「我的 → 检查更新」走同一条通道"
+  "versionCode": 203,
+  "versionName": "2.3.16",
+  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.16/YILUTANTU-2.3.16-auth.apk",
+  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.16/YILUTANTU-2.3.16-auth.apk",
+  "urlFallback": "https://aka.doubaocdn.com/s/JPjhckohfq",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/JPjhckohfq",
+  "notes": "2.3.16 更新内容：\n· 通道诊断新增「从云端取蓝牙钥匙」（走 btkey 网关实测）\n· 云端通道凭据换成现行 appId/密钥\n· 车模与控制逻辑不改"
 }
