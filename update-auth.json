@@ -1,9 +1,9 @@
 {
-  "versionCode": 212,
-  "versionName": "2.3.25",
-  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.25/YILUTANTU-2.3.25-auth.apk",
-  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.25/YILUTANTU-2.3.25-auth.apk",
-  "urlFallback": "https://cdn.jsdelivr.net/gh/1yilutantu123/YILUTANTU@main/auth/YILUTANTU-2.3.25-auth.apk",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/GIw46CFmDZ",
-  "notes": "2.3.20 更新内容：\n· 数字钥匙探测加一条对照路径 /asd/v1/rt/data，判断 BFF 是整体 403 还是路径问题"
+  "versionCode": 213,
+  "versionName": "2.4.0",
+  "notes": "2.4.0：移除蓝牙模块；更新检查改走 CDN，慢源 5 秒自动切；最新版不再推送",
+  "url": "https://aka.doubaocdn.com/s/mFgtHyum8s",
+  "urlChild": "https://aka.doubaocdn.com/s/mFgtHyum8s",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.0/YILUTANTU-2.4.0-auth.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.0/YILUTANTU-2.4.0-auth.apk"
 }
