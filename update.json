@@ -1,9 +1,9 @@
 {
-  "versionCode": 201,
-  "versionName": "2.3.14",
-  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.14/YILUTANTU-2.3.14-host.apk",
-  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.14/YILUTANTU-2.3.14-host.apk",
-  "urlFallback": "https://aka.doubaocdn.com/s/U7NxmzBM5Z",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/U7NxmzBM5Z",
-  "notes": "2.3.14 更新内容：\n· 进软件默认水墨丹青主题\n· 一号多车：账号下多台车可切换，车况车控跟着切\n· 更新推送改成水墨样式，一进 App 就弹，可直接在 App 内下载安装"
+  "versionCode": 202,
+  "versionName": "2.3.15",
+  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.15/YILUTANTU-2.3.15-host.apk",
+  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.15/YILUTANTU-2.3.15-host.apk",
+  "urlFallback": "https://aka.doubaocdn.com/s/MnCTziolMQ",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/MnCTziolMQ",
+  "notes": "2.3.15 更新内容：\n· 已是最新不再弹推送\n· 推送框缩小，一屏轻量显示\n· 点「稍后」立即收起，下次进 App 再推\n· 推送框的下载与「我的 → 检查更新」走同一条通道"
 }
