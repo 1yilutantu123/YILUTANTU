@@ -1,9 +1,9 @@
 {
-  "versionCode": 217,
-  "versionName": "2.4.4",
-  "notes": "2.4.4：闪退自动落日志（版本/机型/GLES/崩溃阶段+堆栈），下次进 App 弹一次，可复制或一键发送",
-  "url": "https://aka.doubaocdn.com/s/r8jIIoOYWm",
-  "urlChild": "https://aka.doubaocdn.com/s/r8jIIoOYWm",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.4/YILUTANTU-2.4.4-auth.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.4/YILUTANTU-2.4.4-auth.apk"
+  "versionCode": 218,
+  "versionName": "2.4.5",
+  "notes": "2.4.5：闪退自动上报后台（不用你手动发），发不出去自动排队下次补发；弹框会显示「已自动发送」时间",
+  "url": "https://aka.doubaocdn.com/s/e4BPZJKb71",
+  "urlChild": "https://aka.doubaocdn.com/s/e4BPZJKb71",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.5/YILUTANTU-2.4.5-auth.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.5/YILUTANTU-2.4.5-auth.apk"
 }
