@@ -1,9 +1,9 @@
 {
-  "versionCode": 223,
-  "versionName": "2.5.0",
-  "notes": "2.5.0：旋转车模转速降慢（170ms/帧，约 2.7 秒一圈）；更新弹窗再缩小",
-  "url": "https://aka.doubaocdn.com/s/cWC2T0uYt1",
-  "urlChild": "https://aka.doubaocdn.com/s/cWC2T0uYt1",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.0/YILUTANTU-2.5.0-auth.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.0/YILUTANTU-2.5.0-auth.apk"
+  "versionCode": 224,
+  "versionName": "2.5.1",
+  "notes": "2.5.1：旋转组件取消旋转，中间改为静态车模（漆色/车牌仍跟 App 同步），四个键不变",
+  "url": "https://aka.doubaocdn.com/s/TbkALrDvOy",
+  "urlChild": "https://aka.doubaocdn.com/s/TbkALrDvOy",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.1/YILUTANTU-2.5.1-auth.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.1/YILUTANTU-2.5.1-auth.apk"
 }
