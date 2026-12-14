@@ -1,9 +1,9 @@
 {
-  "versionCode": 219,
-  "versionName": "2.4.6",
-  "notes": "2.4.6：更新弹窗改紧凑小卡；同版本 6 小时内只弹一次；修掉「装完又弹一次安装」",
-  "url": "https://aka.doubaocdn.com/s/HqYoxQm8jI",
-  "urlChild": "https://aka.doubaocdn.com/s/HqYoxQm8jI",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.6/YILUTANTU-2.4.6-auth.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.6/YILUTANTU-2.4.6-auth.apk"
+  "versionCode": 220,
+  "versionName": "2.4.7",
+  "notes": "2.4.7：新增 4×2 旋转车模组件——中间车模自转，左解锁/启动、右上锁/寻车，按键直接下发不进 App",
+  "url": "https://aka.doubaocdn.com/s/tai9QECqCi",
+  "urlChild": "https://aka.doubaocdn.com/s/tai9QECqCi",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.7/YILUTANTU-2.4.7-auth.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.4.7/YILUTANTU-2.4.7-auth.apk"
 }
