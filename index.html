@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>一路坦途</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #05080e;
+    --line: #1d3450;
+    --cyan: #22e3ff;
+    --magenta: #ff2ecc;
+    --green: #22e39b;
+    --text: #d8eaf5;
+    --dim: #7e97ad;
+  }
+  body {
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at 12% 0%, rgba(0, 229, 255, .10), transparent 45%),
+      radial-gradient(circle at 88% 8%, rgba(255, 46, 204, .10), transparent 45%),
+      var(--bg);
+    color: var(--text);
+    font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    padding: 40px 18px 60px;
+    display: flex;
+    justify-content: center;
+  }
+  .wrap { width: 100%; max-width: 520px; }
+
+  .head { display: flex; align-items: flex-end; gap: 12px; }
+  .head .bar { width: 3px; height: 30px; background: linear-gradient(var(--cyan), var(--magenta)); }
+  .title { font-size: 26px; font-weight: 800; letter-spacing: 2px; }
+  .sub { margin: 8px 0 0 15px; font-size: 11px; letter-spacing: 2px; color: var(--cyan); }
+  .hline { margin: 14px 0 24px; height: 1px; background: linear-gradient(90deg, var(--cyan), rgba(255,46,204,.5), transparent); }
+
+  .card {
+    position: relative;
+    background: linear-gradient(135deg, rgba(0,229,255,.05), rgba(255,46,204,.04) 60%, rgba(10,18,32,.9));
+    border: 1px solid var(--line);
+    border-radius: 2px 16px 2px 16px;
+    padding: 18px;
+    margin-bottom: 16px;
+    overflow: hidden;
+  }
+  .card::before {
+    content: "";
+    position: absolute; inset: 0;
+    border-left: 2px solid rgba(0,229,255,.55);
+    border-bottom: 2px solid rgba(255,46,204,.45);
+    pointer-events: none;
+  }
+  .row1 { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .ver { font-size: 16px; font-weight: 700; letter-spacing: 1px; }
+  .tag { font-size: 10px; letter-spacing: 1px; padding: 3px 8px; border: 1px solid rgba(34,227,255,.45); color: var(--cyan); border-radius: 2px 8px 2px 8px; }
+  .tag.warn { border-color: rgba(255,46,204,.45); color: #ff9bea; }
+  .desc { margin-top: 8px; font-size: 12px; line-height: 1.75; color: var(--dim); }
+
+  .btn {
+    position: relative;
+    display: block;
+    width: 100%;
+    margin-top: 14px;
+    padding: 14px;
+    background: linear-gradient(135deg, rgba(0,229,255,.16), rgba(255,46,204,.12));
+    border: 1px solid rgba(0,229,255,.55);
+    color: #d9fbff;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 2px 12px 2px 12px;
+    transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+    font-family: inherit;
+  }
+  .btn:hover { transform: translateY(-1px); border-color: var(--cyan); box-shadow: 0 0 20px rgba(0,229,255,.28); }
+  .btn:active { transform: translateY(0); }
+  .btn .name { display: block; font-size: 11px; color: var(--dim); margin-top: 6px; letter-spacing: .5px; }
+  .btn[disabled] { opacity: .65; cursor: progress; }
+
+  .status { margin-top: 10px; font-size: 11px; color: var(--dim); min-height: 16px; letter-spacing: .5px; }
+  .status b { color: var(--green); font-weight: 500; }
+
+  .foot { margin-top: 20px; font-size: 10.5px; line-height: 1.9; color: #56718a; }
+  .foot span { color: var(--magenta); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head"><div class="bar"></div><div class="title">一路坦途</div></div>
+  <p class="sub">JETOUR CONTROL</p>
+  <div class="hline"></div>
+
+  <div class="card">
+    <div class="row1">
+      <span class="ver">v2.3.04</span>
+      <span class="tag">最新</span>
+      <span class="tag">诊断版</span>
+    </div>
+    <p class="desc">自带崩溃记录：启动异常时下次打开会显示诊断页，可复制内容。车模舞台、车牌样式、流光边框、仪表灯带都在，另附星际传送门风格的 4×2 桌面组件（车模带水面倒影）。</p>
+    <button class="btn" data-url="https://aka.doubaocdn.com/s/MdfcgAegUy" data-name="一路坦途.apk">
+      下载安装包<span class="name">一路坦途.apk</span>
+    </button>
+    <div class="status"></div>
+  </div>
+
+  <div class="card">
+    <div class="row1">
+      <span class="ver">v2.3.04</span>
+      <span class="tag warn">旧版</span>
+    </div>
+    <p class="desc">早期稳定版本。装回新版需重新下载覆盖安装。</p>
+    <button class="btn" data-url="https://aka.doubaocdn.com/s/MdfcgAegUy" data-name="一路坦途.apk">
+      下载安装包<span class="name">一路坦途.apk</span>
+    </button>
+    <div class="status"></div>
+  </div>
+
+  <p class="foot">
+    文件名固定为 <span>一路坦途.apk</span>。<br>
+    首次安装需允许「安装未知来源应用」；若提示“无法安全下载”，点「仍要下载」。
+  </p>
+</div>
+
+<script>
+// 先抓成 blob，再用 a[download] 固定文件名；直链会变成存储哈希名。
+document.querySelectorAll('.btn').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var url = btn.dataset.url, name = btn.dataset.name;
+    var st = btn.closest('.card').querySelector('.status');
+    var original = btn.innerHTML;
+    btn.disabled = true;
+    btn.innerHTML = '正在下载…<span class="name">' + name + '</span>';
+    st.textContent = '正在从服务器获取安装包，约 20MB…';
+
+    fetch(url, { mode: 'cors' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.blob(); })
+      .then(function (blob) {
+        var obj = URL.createObjectURL(new Blob([blob], { type: 'application/vnd.android.package-archive' }));
+        var a = document.createElement('a');
+        a.href = obj; a.download = name;
+        document.body.appendChild(a); a.click(); document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(obj); }, 60000);
+        st.innerHTML = '已保存为 <b>' + name + '</b>（' + (blob.size / 1048576).toFixed(1) + ' MB），到文件里点开安装。';
+      })
+      .catch(function (e) {
+        var a = document.createElement('a');
+        a.href = url; a.download = name; a.rel = 'noopener';
+        document.body.appendChild(a); a.click(); document.body.removeChild(a);
+        st.textContent = '已改用直链下载（' + e.message + '）。';
+      })
+      .finally(function () { btn.disabled = false; btn.innerHTML = original; });
+  });
+});
+</script>
+</body>
+</html>
