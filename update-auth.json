@@ -1,9 +1,9 @@
 {
-  "versionCode": 204,
-  "versionName": "2.3.17",
-  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.17/YILUTANTU-2.3.17-auth.apk",
-  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.17/YILUTANTU-2.3.17-auth.apk",
-  "urlFallback": "https://aka.doubaocdn.com/s/qplxG8r0CM",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/qplxG8r0CM",
-  "notes": "2.3.17 更新内容：\n· 蓝牙钥匙探测改走 STSP sdkAuth，车主台 web 会话也能取\n· 云端凭据换成现行 appId/密钥"
+  "versionCode": 205,
+  "versionName": "2.3.18",
+  "url": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.18/YILUTANTU-2.3.18-auth.apk",
+  "urlChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.3.18/YILUTANTU-2.3.18-auth.apk",
+  "urlFallback": "https://aka.doubaocdn.com/s/ayU8IdrbL5",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/ayU8IdrbL5",
+  "notes": "2.3.18 更新内容：\n· queryBindList 按官方信封补 brandCode:JETOUR\n· 通道原文支持一键复制"
 }
