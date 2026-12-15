@@ -4,6 +4,6 @@
   "notes": "2.6.3：车主台恢复为默认通道（VIN 会自动带回）；「我的」可手填 17 位 VIN；首次启动自动关掉「只走网关直连」。",
   "url": "https://aka.doubaocdn.com/s/qynhgdSVHK",
   "urlChild": "https://aka.doubaocdn.com/s/qynhgdSVHK",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.6.3/YILUTANTU-2.6.3-auth.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.6.3/YILUTANTU-2.6.3-auth.apk"
+  "urlFallback": "https://aka.doubaocdn.com/s/qynhgdSVHK",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/qynhgdSVHK"
 }
