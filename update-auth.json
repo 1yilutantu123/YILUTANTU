@@ -1,9 +1,7 @@
 {
-  "versionCode": 227,
-  "versionName": "2.5.4",
-  "notes": "2.5.4：修水墨主题下更新弹窗被撑成整屏高，弹窗恢复成中间小卡",
-  "url": "https://aka.doubaocdn.com/s/VC0RhVYMgK",
-  "urlChild": "https://aka.doubaocdn.com/s/VC0RhVYMgK",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.4/YILUTANTU-2.5.4-auth.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.4/YILUTANTU-2.5.4-auth.apk"
+  "versionCode": 234,
+  "versionName": "2.6.1",
+  "url": "https://aka.doubaocdn.com/s/EkNVaD8YT4",
+  "size": 23861098,
+  "notes": "车况未同步时直接说明原因，并在首次失败后 3 秒自动重试一次；主机白名单新增 PFCG-PYMA；指令下发不再等回执，拿到受理号即返回。"
 }
