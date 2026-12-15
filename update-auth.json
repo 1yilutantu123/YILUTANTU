@@ -1,9 +1,9 @@
 {
-  "versionCode": 227,
-  "versionName": "2.5.4",
-  "notes": "2.5.4：修水墨主题下更新弹窗被撑成整屏高，弹窗恢复成中间小卡",
-  "url": "https://aka.doubaocdn.com/s/VC0RhVYMgK",
-  "urlChild": "https://aka.doubaocdn.com/s/VC0RhVYMgK",
-  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.4/YILUTANTU-2.5.4-auth.apk",
-  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.4/YILUTANTU-2.5.4-auth.apk"
+  "versionCode": 236,
+  "versionName": "2.6.3",
+  "notes": "2.6.3：车主台恢复为默认通道（VIN 会自动带回）；「我的」可手填 17 位 VIN；首次启动自动关掉「只走网关直连」。",
+  "url": "https://aka.doubaocdn.com/s/qynhgdSVHK",
+  "urlChild": "https://aka.doubaocdn.com/s/qynhgdSVHK",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.6.3/YILUTANTU-2.6.3-auth.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.6.3/YILUTANTU-2.6.3-auth.apk"
 }
