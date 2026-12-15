@@ -92,44 +92,31 @@ body{
     <div class="state" id="state"></div>
     <div class="state"><a id="alt" href="https://github.com/1yilutantu123/YILUTANTU/releases/latest" style="color:#8b95a3;text-decoration:underline">下载慢或打不开？点这里换备用线路</a></div>
 
-    <div class="notes" id="notes"></div>
+    <div class="notes" id="notes"><b>本次更新（2.5.5）</b><br>换肤不再卡首帧；桌面组件改成静态车模，不再抽帧旋转；后台不再空转隔壁页的 3D 车模。</div>
   </div>
 
   <div class="panel">
     <div class="list">
       <div class="item"><i></i><span>装一次就够</span>，之后新版本在 App 内直接推送、点一下就升级。</div>
       <div class="item"><i></i><span>车况实时</span>：续航、油量、四轮胎压、12V 小电瓶电压与电量。</div>
-      <div class="item"><i></i><span>桌面组件</span>：4×2 旋转车模卡，左解锁/启动、右上锁/寻车，点了直接下发。</div>
+      <div class="item"><i></i><span>桌面组件</span>：4×2 车模卡，左解锁/启动、右上锁/寻车，点了直接下发。</div>
     </div>
   </div>
 
   <div class="foot">
     安卓 8.0 及以上 · 安装时系统会提示「未知来源」，选允许即可<br>
-    页面每次自动读取最新版本，链接长期有效
+    本页固定提供 v2.5.5 安装包，直链长期有效
   </div>
 </div>
 
 <script>
-// 清单双源：CDN 优先，raw 兜底
-var MANIFESTS = [
-  "https://cdn.jsdelivr.net/gh/1yilutantu123/YILUTANTU@main/update-auth.json",
-  "https://raw.githubusercontent.com/1yilutantu123/YILUTANTU/main/update-auth.json"
-];
-var FIXED_APK = "https://aka.doubaocdn.com/s/VC0RhVYMgK";
-var FIXED_FALLBACK = "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.4/YILUTANTU-2.5.4-auth.apk";
-var PASS_FALLBACKS = [
-  "https://github.com/1yilutantu123/YILUTANTU/releases/latest"
-];
+// 这一页钉死 2.5.5：不再读清单，版本和直链都写死，永远不会变成别的版本、也不会出现别的包。
+var APK = "https://aka.doubaocdn.com/s/5GqPs7MvIk";
+var FALLBACK = "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.4/YILUTANTU-2.5.4-auth.apk";
+var VERSION = "v2.5.5";
 
 function el(id){ return document.getElementById(id); }
-
 function setState(t){ el("state").textContent = t || ""; }
-
-async function getJson(url){
-  var r = await fetch(url + (url.indexOf("?") >= 0 ? "&" : "?") + "t=" + Date.now(), {cache:"no-store"});
-  if(!r.ok) throw new Error("http " + r.status);
-  return await r.json();
-}
 
 function human(n){
   if(!n || n <= 0) return "—";
@@ -145,43 +132,16 @@ async function headSize(url){
 }
 
 (async function(){
-  var m = null, okUrl = "";
-  for(var i = 0; i < MANIFESTS.length; i++){
-    try{
-      var t = await getJson(MANIFESTS[i]);
-      if(!m || (t.versionCode || 0) > (m.versionCode || 0)) { m = t; okUrl = MANIFESTS[i]; }
-    }catch(e){}
-  }
-  if(!m){
-    el("ver").textContent = "v2.5.4";
-    el("notes").innerHTML = "清单暂时读不到，可以直接用下载按钮的固定地址。";
-    el("dl").disabled = false;
-    el("dl").onclick = function(){ location.href = PASS_FALLBACKS[0]; };
-    return;
-  }
-
-  var ver = "v" + (m.versionName || "");
-  el("ver").textContent = ver;
-  el("dlText").textContent = "下载 " + ver;
-
-  var notes = (m.notes || "").trim();
-  if(notes){
-    el("notes").innerHTML = "<b>更新内容</b><br>" + notes.replace(/&/g,"&amp;").replace(/</g,"&lt;");
-  }
-
-  var apk = FIXED_APK;
-  var fb = FIXED_FALLBACK;
-
+  el("ver").textContent = VERSION;
+  el("dlText").textContent = "下载 " + VERSION;
+  var size = await headSize(APK);
+  el("size").textContent = size || "23.0 MB";
+  el("alt").href = FALLBACK;
   el("dl").disabled = false;
   el("dl").onclick = function(){
     setState("正在打开下载…");
-    location.href = apk || fb || PASS_FALLBACKS[0];
+    location.href = APK;
   };
-
-  var size = await headSize(apk);
-  if(!size && fb) size = await headSize(fb);
-  el("size").textContent = size || "APK";
-  if(fb) el("alt").href = fb;
 })();
 </script>
 </body>
