@@ -1,7 +1,9 @@
 {
-  "versionCode": 234,
-  "versionName": "2.6.1",
-  "url": "https://aka.doubaocdn.com/s/enXejyokzM",
-  "size": 23861098,
-  "notes": "车况未同步时直接说明原因，并在首次失败后 3 秒自动重试一次；主机白名单新增 PFCG-PYMA；指令下发不再等回执，拿到受理号即返回。"
+  "versionCode": 226,
+  "versionName": "2.5.3",
+  "notes": "2.5.3：主机版仅限本机签发（其他机器装上也签不出码）；授权密钥轮换，旧主机包签的码全部失效",
+  "url": "https://aka.doubaocdn.com/s/kY7QWNf5Z9",
+  "urlChild": "https://aka.doubaocdn.com/s/kY7QWNf5Z9",
+  "urlFallback": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.3/YILUTANTU-2.5.3-host.apk",
+  "urlFallbackChild": "https://github.com/1yilutantu123/YILUTANTU/releases/download/v2.5.3/YILUTANTU-2.5.3-host.apk"
 }
