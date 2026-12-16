@@ -1,9 +1,9 @@
 {
-  "versionCode": 275,
-  "versionName": "2.10.2",
-  "notes": "2.10.2：「我的」页更新卡现在一直显示更新内容（已是最新时也显示本次更新说明）；授权是远程审批，主机选有效期写备注点同意即进入，撤回 20 秒内生效。",
-  "url": "https://aka.doubaocdn.com/s/SIKSGbUo37",
-  "urlChild": "https://aka.doubaocdn.com/s/SIKSGbUo37",
-  "urlFallback": "https://aka.doubaocdn.com/s/SIKSGbUo37",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/SIKSGbUo37"
+  "versionCode": 276,
+  "versionName": "2.10.3",
+  "notes": "2.10.3：更新内容现在任何情况下都显示（清单拉不到或已是最新也有说明）；509 这类平台拒绝改成说人话——账号没绑车会直接提示去绑车，不再刷「解密失败」。",
+  "url": "https://aka.doubaocdn.com/s/pjHfCzNCWP",
+  "urlChild": "https://aka.doubaocdn.com/s/pjHfCzNCWP",
+  "urlFallback": "https://aka.doubaocdn.com/s/pjHfCzNCWP",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/pjHfCzNCWP"
 }
