@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>捷途 · 车控客户端下载</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" />
+<style>
+  :root{
+    --bg:#101114;
+    --bg2:#17181d;
+    --panel:rgba(255,255,255,.045);
+    --line:rgba(255,255,255,.09);
+    --text:#F2F3F5;
+    --dim:#9A9BA4;
+    --silver:#DFE3EA;
+    --green:#3ED598;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:
+      radial-gradient(900px 520px at 50% -8%, rgba(120,130,160,.20), transparent 70%),
+      radial-gradient(700px 480px at 100% 30%, rgba(90,110,140,.10), transparent 70%),
+      linear-gradient(180deg,#101114 0%,#0D0E11 58%,#0A0B0D 100%);
+    background-attachment:fixed;
+    color:var(--text);
+    font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    font-size:15px;line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px;}
+
+  /* ===== 顶部导航 ===== */
+  header{
+    position:sticky;top:0;z-index:20;
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    background:rgba(13,14,17,.72);
+    border-bottom:1px solid rgba(255,255,255,.06);
+  }
+  .nav{display:flex;align-items:center;gap:10px;height:58px;}
+  .nav img{height:16px;width:auto;filter:drop-shadow(0 1px 6px rgba(0,0,0,.6));}
+  .nav .tag{
+    display:inline-flex;align-items:center;gap:5px;
+    font-size:11px;color:var(--dim);
+    border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin-left:2px;
+  }
+  .nav .spacer{flex:1;}
+  .nav a.mini{
+    font-size:12.5px;color:var(--dim);border:1px solid var(--line);
+    border-radius:999px;padding:6px 14px;transition:.2s;
+  }
+  .nav a.mini:hover{color:var(--text);border-color:rgba(255,255,255,.24);}
+
+  /* ===== 首屏 ===== */
+  .hero{padding:44px 0 8px;text-align:center;}
+  .hero .wordmark{width:min(420px,82%);height:auto;filter:drop-shadow(0 10px 34px rgba(0,0,0,.55));}
+  .hero h1{
+    font-size:26px;line-height:1.4;font-weight:700;margin:26px 0 8px;letter-spacing:.5px;
+  }
+  .hero p.sub{color:var(--dim);font-size:14px;margin:0 auto;max-width:520px;}
+
+  .meta{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:20px 0 0;
+  }
+  .meta span{
+    font-size:12px;color:#C8CAD1;background:var(--panel);
+    border:1px solid var(--line);border-radius:999px;padding:5px 12px;
+  }
+
+  .cta{margin:26px 0 0;display:flex;flex-direction:column;align-items:center;gap:10px;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    width:min(340px,100%);height:56px;border-radius:16px;
+    background:linear-gradient(180deg,#F4F6FA 0%,#D7DBE4 100%);
+    color:#12141a;font-weight:700;font-size:16px;letter-spacing:.5px;
+    box-shadow:0 12px 30px rgba(200,210,230,.16), inset 0 1px 0 rgba(255,255,255,.9);
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .btn:active{transform:translateY(1px) scale(.995);}
+  .btn svg{width:18px;height:18px;}
+  .cta .hint{font-size:12px;color:#7E808A;}
+
+  /* ===== 通用区块 ===== */
+  section{padding:44px 0 0;}
+  h2{font-size:18px;font-weight:700;margin:0 0 4px;letter-spacing:.4px;}
+  .h2sub{color:var(--dim);font-size:13px;margin:0 0 18px;}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;}
+  .card{
+    background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));
+    border:1px solid var(--line);border-radius:18px;padding:18px;
+  }
+  .card h3{margin:0 0 6px;font-size:14.5px;font-weight:600;display:flex;align-items:center;gap:8px;}
+  .card h3 i{
+    width:26px;height:26px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;
+    background:rgba(255,255,255,.07);border:1px solid var(--line);font-style:normal;font-size:13px;
+  }
+  .card p{margin:0;color:var(--dim);font-size:13px;line-height:1.75;}
+
+  /* ===== 更新记录 ===== */
+  .log{display:flex;flex-direction:column;gap:10px;}
+  .log .row{
+    display:flex;gap:14px;padding:16px 18px;border-radius:16px;
+    background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);
+  }
+  .log .ver{
+    flex:0 0 62px;font-weight:700;font-size:13.5px;color:var(--silver);
+    font-variant-numeric:tabular-nums;
+  }
+  .log .ver em{display:block;font-style:normal;font-size:10.5px;color:#6E7079;font-weight:400;margin-top:2px;}
+  .log ul{margin:0;padding-left:16px;color:var(--dim);font-size:13px;}
+  .log li{margin:2px 0;}
+  .log li::marker{color:#55575f;}
+
+  /* ===== 安装步骤 ===== */
+  .steps{counter-reset:s;display:flex;flex-direction:column;gap:10px;}
+  .steps .step{
+    display:flex;gap:12px;align-items:flex-start;
+    padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.03);
+    border:1px solid rgba(255,255,255,.06);
+  }
+  .steps .step b{
+    flex:0 0 22px;height:22px;border-radius:50%;background:rgba(255,255,255,.08);
+    display:flex;align-items:center;justify-content:center;font-size:12px;color:#D8DAE1;font-weight:600;
+  }
+  .steps .step span{color:#C3C5CD;font-size:13.2px;}
+
+  /* ===== 提示 ===== */
+  .notice{
+    margin-top:14px;font-size:12px;color:#8A8C95;line-height:1.8;
+    border-left:2px solid rgba(255,255,255,.14);padding-left:12px;
+  }
+
+  footer{
+    margin-top:52px;border-top:1px solid rgba(255,255,255,.07);
+    padding:26px 0 44px;color:#63656E;font-size:12px;text-align:center;line-height:1.9;
+  }
+  footer b{color:#A9ABB4;font-weight:500;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <img src="assets/jetour.png" alt="JETOUR" />
+    <span class="tag">车控 · 非官方</span>
+    <span class="spacer"></span>
+    <a class="mini" href="#download">下载</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero" id="download">
+    <img class="wordmark" src="assets/jetour.png" alt="JETOUR" />
+    <h1>捷途 · 车控客户端</h1>
+    <p class="sub">直连车辆 NTSP 通道的自建客户端：车况、控车、自定义车模与桌面小组件，登录态只留在这台手机上。</p>
+
+    <div class="meta">
+      <span>版本 1.3.9</span>
+      <span>51 MB</span>
+      <span>Android 8.0+</span>
+      <span>简体中文</span>
+    </div>
+
+    <div class="cta">
+      <a class="btn" href="assets/jetour-1.3.9.apk" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
+        下载 APK
+      </a>
+      <span class="hint">SHA-256 前缀 305b07cf0de441b7 · 授权版</span>
+    </div>
+  </section>
+
+  <!-- ===== 功能 ===== -->
+  <section>
+    <h2>它能做什么</h2>
+    <p class="h2sub">功能都围绕日常用车最常点的几件事，没有多余入口。</p>
+    <div class="grid">
+      <div class="card">
+        <h3><i>◉</i>实时车况</h3>
+        <p>总里程、四轮胎压（bar）、12V 电压、油量、锁车与在线状态，一屏看完，右上角一键刷新。</p>
+      </div>
+      <div class="card">
+        <h3><i>⎈</i>一键控车</h3>
+        <p>寻车喇叭、空调 24°、解锁 / 上锁、刷新车况。指令走车辆 NTSP 通道，受车控密码与车端在线状态约束。</p>
+      </div>
+      <div class="card">
+        <h3><i>◭</i>自定义车模</h3>
+        <p>上传一张爱车照片，本机自动抠图并做影棚渲染（深灰底 + 顶光 + 倒影），首页按区域自适应展示。</p>
+      </div>
+      <div class="card">
+        <h3><i>▤</i>桌面小组件</h3>
+        <p>不用打开 App 就能看到车模与关键车况，车模可选影棚图或透明底。</p>
+      </div>
+      <div class="card">
+        <h3><i>⚿</i>设备授权</h3>
+        <p>授权码与本机设备绑定，到期或换机时在「我的 → 设备授权」里续期，不影响已登录的账号。</p>
+      </div>
+      <div class="card">
+        <h3><i>↯</i>交互细节</h3>
+        <p>磨砂深灰主题、流光按键带悬空投影；首页车模固定不动，按键随滑动浮在车模之上。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 安装 ===== -->
+  <section>
+    <h2>装到手机上</h2>
+    <p class="h2sub">用手机浏览器打开本页再点下载，直接点安装就行。</p>
+    <div class="steps">
+      <div class="step"><b>1</b><span>点上面的「下载 APK」，等文件下载完（约 51 MB）。</span></div>
+      <div class="step"><b>2</b><span>在通知栏或「文件管理 → Downloads」里点开它；系统提示「禁止安装未知应用」时，允许浏览器安装即可。</span></div>
+      <div class="step"><b>3</b><span>打开「捷途」，用捷途账号手机号登录（密码或短信验证码）。</span></div>
+      <div class="step"><b>4</b><span>进「我的 → 设备授权 / 授权码」激活本机，首页会自动拉取车况。</span></div>
+    </div>
+    <p class="notice">
+      控车指令需要 6 位车控密码，且车辆需处于在线（未深度休眠）状态；熄火久停时车况可能拉不到，属正常现象。本应用为个人自建的非官方客户端，与捷途官方无隶属关系。
+    </p>
+  </section>
+
+  <!-- ===== 更新记录 ===== -->
+  <section>
+    <h2>更新记录</h2>
+    <p class="h2sub">从车模开始一路改到现在，主要变动都在下面。</p>
+    <div class="log">
+      <div class="row">
+        <div class="ver">1.3.9<em>最新</em></div>
+        <ul>
+          <li>启用 JETOUR 字标新图标（自适应图标，深色底银白字）</li>
+          <li>软件名称改为「捷途」</li>
+          <li>首页车模区固定占 62% 屏高，车模按区域自适应不再裁切</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div class="ver">1.3.8</div>
+        <ul>
+          <li>首页改为「固定车模 + 上层滚动按键」，滑动时按键浮在车模之上</li>
+          <li>抠图边缘加两遍 alpha 平滑，压掉硬台阶锯齿</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div class="ver">1.3.7</div>
+        <ul>
+          <li>车模显示区固定半屏高度，修掉边缘粗糙与显示不全</li>
+          <li>影棚合成压缩上下留白，车在图里占比约 77%</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div class="ver">1.3.3–1.3.6</div>
+        <ul>
+          <li>流光按键（胶囊 + 圆形）与悬空投影</li>
+          <li>车况卡片下移到按键之下，深灰影棚主题统一</li>
+          <li>修流光描边整体旋转导致的横跨大弧线 bug</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <b>捷途车控客户端</b> · 个人自建，仅供本机使用<br />
+    本页只放授权版安装包 · 版本 1.3.9 · 包名 com.tantu.jetour
+  </footer>
+
+</main>
+</body>
+</html>
