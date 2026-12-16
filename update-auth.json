@@ -1,9 +1,9 @@
 {
-  "versionCode": 274,
-  "versionName": "2.10.1",
-  "notes": "2.10.1：更新说明这次完整显示（之前只放两行，长一点就被截断）；授权仍是主机远程审批——填抖音名申请，主机选有效期写备注点同意，这边自己进入，撤回 20 秒内生效。",
-  "url": "https://aka.doubaocdn.com/s/CzNRQxywUM",
-  "urlChild": "https://aka.doubaocdn.com/s/CzNRQxywUM",
-  "urlFallback": "https://aka.doubaocdn.com/s/CzNRQxywUM",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/CzNRQxywUM"
+  "versionCode": 275,
+  "versionName": "2.10.2",
+  "notes": "2.10.2：「我的」页更新卡现在一直显示更新内容（已是最新时也显示本次更新说明）；授权是远程审批，主机选有效期写备注点同意即进入，撤回 20 秒内生效。",
+  "url": "https://aka.doubaocdn.com/s/SIKSGbUo37",
+  "urlChild": "https://aka.doubaocdn.com/s/SIKSGbUo37",
+  "urlFallback": "https://aka.doubaocdn.com/s/SIKSGbUo37",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/SIKSGbUo37"
 }
