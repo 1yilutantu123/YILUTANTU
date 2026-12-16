@@ -1,9 +1,0 @@
-{
-  "versionCode": 276,
-  "versionName": "2.10.3",
-  "notes": "2.10.3：更新内容现在任何情况下都显示（清单拉不到或已是最新也有说明）；509 这类平台拒绝改成说人话——账号没绑车会直接提示去绑车，不再刷「解密失败」。",
-  "url": "https://aka.doubaocdn.com/s/pjHfCzNCWP",
-  "urlChild": "https://aka.doubaocdn.com/s/pjHfCzNCWP",
-  "urlFallback": "https://aka.doubaocdn.com/s/pjHfCzNCWP",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/pjHfCzNCWP"
-}
