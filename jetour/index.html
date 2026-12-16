@@ -3,141 +3,144 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>捷途 · 车控客户端下载</title>
+<title>捷途 · 车控客户端 1.3.16</title>
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" />
 <style>
   :root{
-    --bg:#101114;
-    --bg2:#17181d;
-    --panel:rgba(255,255,255,.045);
+    --bg:#0F1013;
+    --panel:rgba(255,255,255,.048);
     --line:rgba(255,255,255,.09);
     --text:#F2F3F5;
     --dim:#9A9BA4;
-    --silver:#DFE3EA;
+    --silver:#E2E6ED;
     --green:#3ED598;
   }
-  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
-  html,body{margin:0;padding:0;}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
   body{
     background:
-      radial-gradient(900px 520px at 50% -8%, rgba(120,130,160,.20), transparent 70%),
-      radial-gradient(700px 480px at 100% 30%, rgba(90,110,140,.10), transparent 70%),
-      linear-gradient(180deg,#101114 0%,#0D0E11 58%,#0A0B0D 100%);
+      radial-gradient(1000px 560px at 50% -10%, rgba(130,140,170,.20), transparent 70%),
+      radial-gradient(760px 520px at 110% 34%, rgba(80,100,140,.10), transparent 70%),
+      linear-gradient(180deg,#0F1013 0%,#0C0D10 60%,#090A0C 100%);
     background-attachment:fixed;
     color:var(--text);
     font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
     font-size:15px;line-height:1.7;
     -webkit-font-smoothing:antialiased;
   }
-  a{color:inherit;text-decoration:none;}
-  .wrap{max-width:920px;margin:0 auto;padding:0 20px;}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
 
-  /* ===== 顶部导航 ===== */
   header{
     position:sticky;top:0;z-index:20;
-    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-    background:rgba(13,14,17,.72);
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+    background:rgba(11,12,15,.74);
     border-bottom:1px solid rgba(255,255,255,.06);
   }
-  .nav{display:flex;align-items:center;gap:10px;height:58px;}
-  .nav img{height:16px;width:auto;filter:drop-shadow(0 1px 6px rgba(0,0,0,.6));}
-  .nav .tag{
-    display:inline-flex;align-items:center;gap:5px;
-    font-size:11px;color:var(--dim);
-    border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin-left:2px;
+  .nav{display:flex;align-items:center;gap:10px;height:58px}
+  .nav img{height:15px;width:auto;opacity:.95}
+  .nav .pill{
+    font-size:11px;color:var(--dim);border:1px solid var(--line);
+    border-radius:999px;padding:2px 9px;
   }
-  .nav .spacer{flex:1;}
+  .nav .spacer{flex:1}
   .nav a.mini{
     font-size:12.5px;color:var(--dim);border:1px solid var(--line);
     border-radius:999px;padding:6px 14px;transition:.2s;
   }
-  .nav a.mini:hover{color:var(--text);border-color:rgba(255,255,255,.24);}
+  .nav a.mini:hover{color:var(--text);border-color:rgba(255,255,255,.26)}
 
   /* ===== 首屏 ===== */
-  .hero{padding:44px 0 8px;text-align:center;}
-  .hero .wordmark{width:min(420px,82%);height:auto;filter:drop-shadow(0 10px 34px rgba(0,0,0,.55));}
-  .hero h1{
-    font-size:26px;line-height:1.4;font-weight:700;margin:26px 0 8px;letter-spacing:.5px;
+  .hero{padding:52px 0 6px;text-align:center}
+  .hero .mark{
+    width:min(440px,84%);height:auto;
+    filter:drop-shadow(0 14px 40px rgba(0,0,0,.6));
   }
-  .hero p.sub{color:var(--dim);font-size:14px;margin:0 auto;max-width:520px;}
+  .hero h1{font-size:26px;line-height:1.45;font-weight:700;margin:26px 0 10px;letter-spacing:.6px}
+  .hero p.sub{color:var(--dim);font-size:13.5px;margin:0 auto;max-width:520px}
 
-  .meta{
-    display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:20px 0 0;
-  }
-  .meta span{
-    font-size:12px;color:#C8CAD1;background:var(--panel);
+  .facts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:20px 0 0}
+  .facts span{
+    font-size:12px;color:#C9CBD2;background:var(--panel);
     border:1px solid var(--line);border-radius:999px;padding:5px 12px;
   }
 
-  .cta{margin:26px 0 0;display:flex;flex-direction:column;align-items:center;gap:10px;}
+  .cta{margin:26px 0 0;display:flex;flex-direction:column;align-items:center;gap:10px}
   .btn{
     display:inline-flex;align-items:center;justify-content:center;gap:10px;
-    width:min(340px,100%);height:56px;border-radius:16px;
-    background:linear-gradient(180deg,#F4F6FA 0%,#D7DBE4 100%);
-    color:#12141a;font-weight:700;font-size:16px;letter-spacing:.5px;
-    box-shadow:0 12px 30px rgba(200,210,230,.16), inset 0 1px 0 rgba(255,255,255,.9);
-    transition:transform .18s ease, box-shadow .18s ease;
+    width:min(330px,100%);height:54px;border-radius:16px;
+    background:linear-gradient(180deg,#F5F7FA 0%,#D6DAE3 100%);
+    color:#12141a;font-weight:700;font-size:16px;letter-spacing:.4px;
+    box-shadow:0 12px 30px rgba(200,210,230,.15), inset 0 1px 0 rgba(255,255,255,.9);
+    transition:transform .16s ease;
   }
-  .btn:active{transform:translateY(1px) scale(.995);}
-  .btn svg{width:18px;height:18px;}
-  .cta .hint{font-size:12px;color:#7E808A;}
+  .btn:active{transform:translateY(1px)}
+  .btn svg{width:18px;height:18px}
+  .cta .hint{font-size:11.5px;color:#7C7E88}
 
-  /* ===== 通用区块 ===== */
-  section{padding:44px 0 0;}
-  h2{font-size:18px;font-weight:700;margin:0 0 4px;letter-spacing:.4px;}
-  .h2sub{color:var(--dim);font-size:13px;margin:0 0 18px;}
+  /* ===== 区块 ===== */
+  section{padding:46px 0 0}
+  h2{font-size:18px;font-weight:700;margin:0 0 4px;letter-spacing:.3px}
+  .lead{color:var(--dim);font-size:13px;margin:0 0 18px}
 
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
   .card{
-    background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));
+    background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.018));
     border:1px solid var(--line);border-radius:18px;padding:18px;
   }
-  .card h3{margin:0 0 6px;font-size:14.5px;font-weight:600;display:flex;align-items:center;gap:8px;}
+  .card h3{margin:0 0 6px;font-size:14.5px;font-weight:600;display:flex;align-items:center;gap:9px}
   .card h3 i{
-    width:26px;height:26px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;
-    background:rgba(255,255,255,.07);border:1px solid var(--line);font-style:normal;font-size:13px;
+    width:26px;height:26px;border-radius:9px;display:inline-flex;
+    align-items:center;justify-content:center;font-style:normal;font-size:13px;
+    background:rgba(255,255,255,.07);border:1px solid var(--line);
   }
-  .card p{margin:0;color:var(--dim);font-size:13px;line-height:1.75;}
+  .card p{margin:0;color:var(--dim);font-size:13px;line-height:1.78}
+
+  .highlight{
+    margin-top:12px;border-radius:20px;padding:20px;
+    border:1px solid rgba(62,213,152,.22);
+    background:linear-gradient(180deg,rgba(62,213,152,.08),rgba(62,213,152,.015));
+  }
+  .highlight h3{margin:0 0 8px;font-size:15px;font-weight:700;color:var(--silver)}
+  .highlight ul{margin:0;padding-left:18px;color:#A9ABB4;font-size:13px;line-height:1.9}
+  .highlight li::marker{color:var(--green)}
 
   /* ===== 更新记录 ===== */
-  .log{display:flex;flex-direction:column;gap:10px;}
-  .log .row{
+  .log{display:flex;flex-direction:column;gap:10px}
+  .row{
     display:flex;gap:14px;padding:16px 18px;border-radius:16px;
     background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);
   }
-  .log .ver{
-    flex:0 0 62px;font-weight:700;font-size:13.5px;color:var(--silver);
-    font-variant-numeric:tabular-nums;
-  }
-  .log .ver em{display:block;font-style:normal;font-size:10.5px;color:#6E7079;font-weight:400;margin-top:2px;}
-  .log ul{margin:0;padding-left:16px;color:var(--dim);font-size:13px;}
-  .log li{margin:2px 0;}
-  .log li::marker{color:#55575f;}
+  .row .ver{flex:0 0 66px;font-weight:700;font-size:13.5px;color:var(--silver)}
+  .row .ver em{display:block;font-style:normal;font-size:10.5px;color:#6E7079;font-weight:400;margin-top:2px}
+  .row ul{margin:0;padding-left:16px;color:var(--dim);font-size:13px}
+  .row li{margin:2px 0}
+  .row li::marker{color:#55575f}
 
   /* ===== 安装步骤 ===== */
-  .steps{counter-reset:s;display:flex;flex-direction:column;gap:10px;}
-  .steps .step{
-    display:flex;gap:12px;align-items:flex-start;
-    padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.03);
+  .steps{display:flex;flex-direction:column;gap:10px}
+  .step{
+    display:flex;gap:12px;align-items:flex-start;padding:14px 16px;
+    border-radius:14px;background:rgba(255,255,255,.03);
     border:1px solid rgba(255,255,255,.06);
   }
-  .steps .step b{
+  .step b{
     flex:0 0 22px;height:22px;border-radius:50%;background:rgba(255,255,255,.08);
-    display:flex;align-items:center;justify-content:center;font-size:12px;color:#D8DAE1;font-weight:600;
+    display:flex;align-items:center;justify-content:center;
+    font-size:12px;color:#D8DAE1;font-weight:600;
   }
-  .steps .step span{color:#C3C5CD;font-size:13.2px;}
+  .step span{color:#C3C5CD;font-size:13.2px}
 
-  /* ===== 提示 ===== */
   .notice{
-    margin-top:14px;font-size:12px;color:#8A8C95;line-height:1.8;
+    margin-top:14px;font-size:12px;color:#8A8C95;line-height:1.85;
     border-left:2px solid rgba(255,255,255,.14);padding-left:12px;
   }
 
   footer{
-    margin-top:52px;border-top:1px solid rgba(255,255,255,.07);
-    padding:26px 0 44px;color:#63656E;font-size:12px;text-align:center;line-height:1.9;
+    margin-top:54px;border-top:1px solid rgba(255,255,255,.07);
+    padding:26px 0 46px;color:#63656E;font-size:12px;text-align:center;line-height:1.95;
   }
-  footer b{color:#A9ABB4;font-weight:500;}
+  footer b{color:#A9ABB4;font-weight:500}
 </style>
 </head>
 <body>
@@ -145,7 +148,7 @@
 <header>
   <div class="wrap nav">
     <img src="assets/jetour.png" alt="JETOUR" />
-    <span class="tag">车控 · 非官方</span>
+    <span class="pill">车控 · 非官方</span>
     <span class="spacer"></span>
     <a class="mini" href="#download">下载</a>
   </div>
@@ -155,11 +158,11 @@
 
   <!-- ===== 首屏 ===== -->
   <section class="hero" id="download">
-    <img class="wordmark" src="assets/jetour.png" alt="JETOUR" />
+    <img class="mark" src="assets/jetour.png" alt="JETOUR" />
     <h1>捷途 · 车控客户端</h1>
-    <p class="sub">直连车辆 NTSP 通道的自建客户端：车况、控车、自定义车模与桌面小组件，登录态只留在这台手机上。</p>
+    <p class="sub">直连车辆 NTSP 通道的自建客户端：车况、控车、自定义车模、桌面小组件。登录态只存在这台手机上。</p>
 
-    <div class="meta">
+    <div class="facts">
       <span>版本 1.3.16</span>
       <span>51 MB</span>
       <span>Android 8.0+</span>
@@ -171,14 +174,14 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
         下载 APK
       </a>
-      <span class="hint">SHA-256 前缀 305b07cf0de441b7 · 授权版</span>
+      <span class="hint">debug 签名 · 同签名的旧版本可直接覆盖安装</span>
     </div>
   </section>
 
   <!-- ===== 功能 ===== -->
   <section>
-    <h2>它能做什么</h2>
-    <p class="h2sub">功能都围绕日常用车最常点的几件事，没有多余入口。</p>
+    <h2>主要功能</h2>
+    <p class="lead">只留日常真正会点的入口，没有多余层级。</p>
     <div class="grid">
       <div class="card">
         <h3><i>◉</i>实时车况</h3>
@@ -186,129 +189,90 @@
       </div>
       <div class="card">
         <h3><i>⎈</i>一键控车</h3>
-        <p>寻车喇叭、空调 24°、解锁 / 上锁、刷新车况。指令走车辆 NTSP 通道，受车控密码与车端在线状态约束。</p>
+        <p>寻车喇叭、空调、解锁 / 上锁。指令走车辆 NTSP 通道，先下发再等回执，点下就有反馈。</p>
       </div>
       <div class="card">
         <h3><i>◭</i>自定义车模</h3>
         <p>上传一张爱车照片，本机自动抠图并做影棚渲染（深灰底 + 顶光 + 倒影），首页按区域自适应展示。</p>
       </div>
       <div class="card">
-        <h3><i>▤</i>桌面小组件</h3>
-        <p>不用打开 App 就能看到车模与关键车况，车模可选影棚图或透明底。</p>
-      </div>
-      <div class="card">
         <h3><i>⚿</i>设备授权</h3>
-        <p>授权码与本机设备绑定，到期或换机时在「我的 → 设备授权」里续期，不影响已登录的账号。</p>
+        <p>授权码与本机绑定，到期或换机在「我的 → 设备授权」续期，不影响已登录账号。</p>
       </div>
       <div class="card">
         <h3><i>↯</i>交互细节</h3>
-        <p>磨砂深灰主题、流光按键带悬空投影；首页车模固定不动，按键随滑动浮在车模之上。</p>
+        <p>深灰影棚主题、流光按键带悬空投影；首页车模固定不动，按键随滑动浮在车模之上。</p>
       </div>
+      <div class="card">
+        <h3><i>▤</i>桌面小组件</h3>
+        <p>不打开 App 也能看车况、直接解锁上锁寻车；车况读 App 最近一次结果，并显示读取时间。</p>
+      </div>
+    </div>
+
+    <div class="highlight">
+      <h3>小组件现在能自己干活</h3>
+      <ul>
+        <li>解锁 / 上锁 / 寻车：后台直接下发，不用跳回 App，成功失败都有提示</li>
+        <li>车况：读 App 最近一次读取结果并显示时间，点「刷新」即时回显</li>
+        <li>操作提示与车况分开存储，点过功能后车况数字不会消失</li>
+      </ul>
     </div>
   </section>
 
   <!-- ===== 安装 ===== -->
   <section>
     <h2>装到手机上</h2>
-    <p class="h2sub">用手机浏览器打开本页再点下载，直接点安装就行。</p>
+    <p class="lead">用手机浏览器打开本页，直接点下载安装。</p>
     <div class="steps">
-      <div class="step"><b>1</b><span>点上面的「下载 APK」，等文件下载完（约 51 MB）。</span></div>
-      <div class="step"><b>2</b><span>在通知栏或「文件管理 → Downloads」里点开它；系统提示「禁止安装未知应用」时，允许浏览器安装即可。</span></div>
+      <div class="step"><b>1</b><span>点上面的「下载 APK」，等文件下完（约 51 MB）。</span></div>
+      <div class="step"><b>2</b><span>在通知栏或「文件管理 → Downloads」点开；提示「禁止安装未知应用」时允许浏览器安装。</span></div>
       <div class="step"><b>3</b><span>打开「捷途」，用捷途账号手机号登录（密码或短信验证码）。</span></div>
-      <div class="step"><b>4</b><span>进「我的 → 设备授权 / 授权码」激活本机，首页会自动拉取车况。</span></div>
+      <div class="step"><b>4</b><span>进「我的 → 设备授权 / 授权码」激活本机，回首页即可拉到车况。</span></div>
     </div>
     <p class="notice">
-      控车指令需要 6 位车控密码，且车辆需处于在线（未深度休眠）状态；熄火久停时车况可能拉不到，属正常现象。本应用为个人自建的非官方客户端，与捷途官方无隶属关系。
+      控车需要 6 位车控密码，且车辆需在线（未深度休眠）；熄火久停车况可能拉不到，属正常现象。本应用为个人自建的非官方客户端，与捷途官方无隶属关系。
     </p>
   </section>
 
   <!-- ===== 更新记录 ===== -->
   <section>
     <h2>更新记录</h2>
-    <p class="h2sub">从车模开始一路改到现在，主要变动都在下面。</p>
+    <p class="lead">近期改动，重点都在首页车模与小组件。</p>
     <div class="log">
       <div class="row">
         <div class="ver">1.3.16<em>最新</em></div>
         <ul>
-          <li>修点过解锁/上锁/寻车后车况消失：临时提示原来写进了车况缓存，把车况顶掉了</li>
-          <li>提示与车况分开存储，操作后车况数字仍在，提示只做后缀</li>
+          <li>修点过解锁 / 上锁 / 寻车后车况消失：临时提示不再覆盖车况缓存</li>
+          <li>提示改为车况后缀，操作后数字仍在</li>
         </ul>
       </div>
       <div class="row">
         <div class="ver">1.3.15</div>
         <ul>
-          <li>修小组件一直显示「打开 App 刷新一次车况」：摘要原来按电动车格式拼（电量/续航），燃油车全是 --</li>
+          <li>修小组件一直提示「打开 App 刷新车况」：摘要原来是电动车格式</li>
           <li>改为按实际字段拼：总里程、油量、锁状态、12V 电压</li>
         </ul>
       </div>
       <div class="row">
         <div class="ver">1.3.14</div>
         <ul>
-          <li>小组件车况改为直接读 App 的缓存结果，不再自己在后台发请求</li>
-          <li>状态行带上 App 上次读取时间，点「刷新」即时回显并弹提示</li>
-          <li>解锁 / 上锁 / 寻车成功只弹提示，不再把车况文案顶掉</li>
+          <li>小组件车况改为直接读 App 缓存，组件不再自己发网络请求</li>
+          <li>状态行带 App 读取时间，点刷新即时回显</li>
         </ul>
       </div>
       <div class="row">
-        <div class="ver">1.3.13</div>
+        <div class="ver">1.3.10–1.3.13</div>
         <ul>
-          <li>小组件点按立刻有反馈：先弹提示、状态行先变「刷新中…」</li>
-          <li>组件里任何失败都会把原因写到状态行，不再静默</li>
-          <li>组件出现或空闲时自动拉一次车况，不必先手动点刷新</li>
-        </ul>
-      </div>
-      <div class="row">
-        <div class="ver">1.3.12</div>
-        <ul>
-          <li>小组件不再误报「未登录」：登录态按本地会话判断，不再依赖云端返回的车名</li>
-          <li>空车况（全是 --）不再写进小组件，改为提示点「刷新」</li>
-          <li>App 启动即同步一次小组件</li>
-        </ul>
-      </div>
-      <div class="row">
-        <div class="ver">1.3.11</div>
-        <ul>
-          <li>指令拆成「先下发、再等回执」：点下按钮立刻给反馈，不再干等</li>
-          <li>回执轮询间隔 3s → 350ms，最长等待 50s → 12s，车在网时 1~3s 出结果</li>
-          <li>执行成功后立刻刷车况，锁状态和里程跟着变</li>
-        </ul>
-      </div>
-      <div class="row">
-        <div class="ver">1.3.10</div>
-        <ul>
-          <li>修「目录里没有这个动作：unlock」，解锁改走 lockControl 正确动作</li>
-          <li>小组件可直接解锁 / 上锁 / 寻车 / 刷新车况，不用跳回 App</li>
-          <li>小组件与 App 数据同步：登录、选车、换车模、刷新都会推一次</li>
+          <li>小组件可直接解锁 / 上锁 / 寻车 / 刷新</li>
+          <li>修「目录里没有这个动作：unlock」，解锁改走 lockControl</li>
+          <li>登录状态按本地会话判断，不再误报未登录</li>
         </ul>
       </div>
       <div class="row">
         <div class="ver">1.3.9</div>
         <ul>
-          <li>启用 JETOUR 字标新图标（自适应图标，深色底银白字）</li>
-          <li>软件名称改为「捷途」</li>
-          <li>首页车模区固定占 62% 屏高，车模按区域自适应不再裁切</li>
-        </ul>
-      </div>
-      <div class="row">
-        <div class="ver">1.3.8</div>
-        <ul>
-          <li>首页改为「固定车模 + 上层滚动按键」，滑动时按键浮在车模之上</li>
-          <li>抠图边缘加两遍 alpha 平滑，压掉硬台阶锯齿</li>
-        </ul>
-      </div>
-      <div class="row">
-        <div class="ver">1.3.7</div>
-        <ul>
-          <li>车模显示区固定半屏高度，修掉边缘粗糙与显示不全</li>
-          <li>影棚合成压缩上下留白，车在图里占比约 77%</li>
-        </ul>
-      </div>
-      <div class="row">
-        <div class="ver">1.3.3–1.3.6</div>
-        <ul>
-          <li>流光按键（胶囊 + 圆形）与悬空投影</li>
-          <li>车况卡片下移到按键之下，深灰影棚主题统一</li>
-          <li>修流光描边整体旋转导致的横跨大弧线 bug</li>
+          <li>JETOUR 字标新图标、软件更名「捷途」</li>
+          <li>首页车模区固定占 62% 屏高，车模自适应不裁切</li>
         </ul>
       </div>
     </div>
