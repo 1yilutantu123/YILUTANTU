@@ -1,9 +1,9 @@
 {
-  "versionCode": 273,
-  "versionName": "2.10.0",
-  "notes": "2.10.0：授权改成主机远程审批——授权版填留言点申请，主机在「待授权设备」选有效期、写备注点同意，授权版自己进入；主机可撤回，20 秒内生效；中转 422、撤回失效两个问题已修。",
-  "url": "https://aka.doubaocdn.com/s/NxKad3tsD8",
-  "urlChild": "https://aka.doubaocdn.com/s/NxKad3tsD8",
-  "urlFallback": "https://aka.doubaocdn.com/s/NxKad3tsD8",
-  "urlFallbackChild": "https://aka.doubaocdn.com/s/NxKad3tsD8"
+  "versionCode": 274,
+  "versionName": "2.10.1",
+  "notes": "2.10.1：更新说明这次完整显示（之前只放两行，长一点就被截断）；授权仍是主机远程审批——填抖音名申请，主机选有效期写备注点同意，这边自己进入，撤回 20 秒内生效。",
+  "url": "https://aka.doubaocdn.com/s/CzNRQxywUM",
+  "urlChild": "https://aka.doubaocdn.com/s/CzNRQxywUM",
+  "urlFallback": "https://aka.doubaocdn.com/s/CzNRQxywUM",
+  "urlFallbackChild": "https://aka.doubaocdn.com/s/CzNRQxywUM"
 }
