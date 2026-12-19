@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>捷途 · 车控客户端 1.4.3</title>
+<title>捷途 · 车控客户端 1.4.4</title>
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" />
 <style>
   :root{
@@ -163,14 +163,14 @@
     <p class="sub">直连车辆 NTSP 通道的自建客户端：车况、控车、自定义车模、桌面小组件。登录态只存在这台手机上。</p>
 
     <div class="facts">
-      <span>版本 1.4.3</span>
+      <span>版本 1.4.4</span>
       <span>51 MB</span>
       <span>Android 8.0+</span>
       <span>简体中文</span>
     </div>
 
     <div class="cta">
-      <a class="btn" href="assets/jetour-1.4.3.apk" download>
+      <a class="btn" href="assets/jetour-1.4.4.apk" download>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
         下载 APK
       </a>
@@ -240,8 +240,9 @@
     <p class="lead">近期改动，重点都在首页车模与小组件。</p>
     <div class="log">
       <div class="row">
-        <div class="ver">1.4.3<em>最新</em></div>
+        <div class="ver">1.4.4<em>最新</em></div>
         <ul>
+          <li>修「点解锁闪退」：日志回调自己调自己导致栈溢出，已改名分开</li>
           <li>蓝牙底层整段换成自带的 Java 模块（Ble / Auth / vckNativeIF 原样并入），不再是我重写的实现</li>
           <li>扫描接口直接用模块自带的 Ble.scan，设备列表实时刷新，点哪台连哪台</li>
           <li>链路连上后第一次解锁/上锁才做钥匙认证，之后复用会话直发</li>
@@ -327,7 +328,7 @@
 
   <footer>
     <b>捷途车控客户端</b> · 个人自建，仅供本机使用<br />
-    本页只放授权版安装包 · 版本 1.4.3 · 包名 com.tantu.jetour
+    本页只放授权版安装包 · 版本 1.4.4 · 包名 com.tantu.jetour
   </footer>
 
 </main>
